@@ -70,6 +70,18 @@
       "Contrato de Prestação de Serviços Educacionais assinado (firma reconhecida em cartório ou assinatura digital qualificada)",
       "E-mail válido"
     ],
+    "documentsRedacao": [
+      "RG / Carteira de Identidade (xerox)",
+      "CPF (xerox)",
+      "Título de Eleitor (xerox)",
+      "Comprovante de residência atualizado",
+      "Certidão de Nascimento ou de Casamento (xerox)",
+      "Histórico escolar do Ensino Médio (xerox)",
+      "Certificado de Conclusão do Ensino Médio ou equivalente (xerox)",
+      "Certificado de Alistamento Militar (Reservista), somente para o sexo masculino",
+      "Diploma de graduação (somente para os casos de 2ª graduação)",
+      "E-mail válido"
+    ],
     "delivery": {
       "ead": "Para cursos EAD, todos os documentos devem ser enviados em PDF via WhatsApp.",
       "presencial": "Para cursos presenciais, a matrícula é presencial no Setor Acadêmico / Secretaria Acadêmica, Av. Dr. João Alberto, 100 - Maria Rita, Pedreiras - MA, 65725-000, de segunda a sexta, das 16:00 às 22:00. É necessário apresentar originais e cópias (xerox) dos documentos."
@@ -86,11 +98,12 @@
     },
     "agentGuidance": [
       "Inscrição online (vestibular, ENEM, transferência, segunda graduação) é em vestibular2.femaf.com.br. A matrícula, depois da aprovação, segue as regras desta seção e do Vestibular 2027.1 (Errata 01).",
-      "Liste os documentos completos quando a pessoa perguntar o que precisa para matricular. Não peça comprovante de renda.",
+      "Se a pessoa ingressou ou vai ingressar pela redação online (prova de redação em vestibular2.femaf.com.br), liste SOMENTE os documentos da redação, de a) a j). Não inclua fotos 3x4, contrato nem comprovante de renda nessa lista.",
+      "Para as demais formas de ingresso, liste os documentos da lista geral quando a pessoa perguntar o que precisa para matricular. Não peça comprovante de renda.",
       "Reservista só é exigido para o sexo masculino maior de 18 anos.",
       "Título de eleitor e quitação eleitoral são exigidos para maiores de 18 anos.",
       "Diploma só é exigido em segunda graduação.",
-      "O contrato deve ser assinado com firma reconhecida em cartório ou assinatura digital qualificada.",
+      "Nas demais formas de ingresso, o contrato deve ser assinado com firma reconhecida em cartório ou assinatura digital qualificada. No ingresso por redação, não peça o contrato.",
       "Se o curso for EAD: documentos em PDF pelo WhatsApp (0800 878 5129).",
       "A graduação da FEMAF é apenas presencial ou EAD.",
       "Se o curso for presencial: comparecer ao Setor Acadêmico, Av. Dr. João Alberto, 100 - Maria Rita, Pedreiras - MA, 65725-000, segunda a sexta, 16:00 às 22:00, com originais e xerox. Para aprovados do Vestibular 2027.1: 01/12/2026 a 02/04/2027.",

@@ -157,9 +157,16 @@ function renderEnrollmentSection(ingress) {
 <article id="documentos-matricula">
   <h2>Documentos necessários para matrícula (graduação)</h2>
   ${field('Setor Acadêmico (presencial)', escapeHtml(`${matricula.academicSector.name} — ${matricula.academicSector.days}, ${matricula.academicSector.hours}. Endereço: ${matricula.academicSector.address ?? ''}`.trim()))}
-  <h3>Lista de documentos</h3>
+  <h3>Lista de documentos — demais formas de ingresso</h3>
   ${list(matricula.documents)}
   <p class="note"><strong>Atenção:</strong> não solicitar comprovante de renda. Esse documento não faz parte da orientação desta base.</p>
+  ${
+    matricula.documentsRedacao?.length
+      ? `<h3>Lista de documentos — ingresso por redação</h3>
+  <p>Use esta lista quando o candidato fez ou vai fazer a redação online em vestibular2.femaf.com.br. É a documentação enviada a quem termina a redação. Não acrescente fotos 3x4, contrato nem comprovante de renda.</p>
+  ${list(matricula.documentsRedacao)}`
+      : ''
+  }
   <h3>Como entregar, conforme a modalidade</h3>
   ${field('EAD', escapeHtml(matricula.delivery.ead))}
   ${field('Presencial', escapeHtml(matricula.delivery.presencial))}
@@ -193,7 +200,11 @@ function enrollmentNotesForCourse(course, matricula) {
   return field(
     'Matrícula e documentos',
     escapeHtml(
-      `Documentos: ${matricula.documents.join('; ')}. ${notes.join(' ')} ${deadlines.join(' ')}${extra} Ver seção Documentos necessários para matrícula.`,
+      `Documentos (demais formas de ingresso): ${matricula.documents.join('; ')}.${
+        matricula.documentsRedacao?.length
+          ? ` Documentos (ingresso por redação online): ${matricula.documentsRedacao.join('; ')}. Nessa forma, não peça fotos 3x4, contrato nem comprovante de renda.`
+          : ''
+      } ${notes.join(' ')} ${deadlines.join(' ')}${extra} Ver seção Documentos necessários para matrícula.`,
     ),
   );
 }
